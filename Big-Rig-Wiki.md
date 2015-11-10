@@ -1,5 +1,3 @@
-# Big Rig Wiki
-
 As issues and questions crop up, they will be added to this page.
 
 ## Why is there a single process (tab) restriction?
